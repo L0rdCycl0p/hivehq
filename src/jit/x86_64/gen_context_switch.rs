@@ -46,7 +46,7 @@ pub fn gen_context_switch(_offset: usize) -> Vec<u8> {
     //
     // xx xx xx xx = Patch
 
-    code.extend_from_slice(&[0x48, 0x8D, 0x0D, 0x00, 0x00, 0x00, 0x00]);
+    code.extend_from_slice(&[0x48, 0x8D, 0x15, 0x00, 0x00, 0x00, 0x00]);
 
     // mov rax, <context_switch_addr>
     code.extend_from_slice(&[0x48, 0xB8]);
